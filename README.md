@@ -109,6 +109,8 @@ Repositório para disponibilizar conteúdo de desenvolvimento(devops, IA, segura
 
 ## Artigos - Web
 
+- [Preservar números grandes e identificadores em JSON](https://bestjson.com/learn/json-large-numbers) - Guia gratuito em inglês sobre perda de precisão em JavaScript e representações seguras para identificadores. <img src="https://img.shields.io/badge/certificado-nao-red">
+
 - [Criando Health check para microserviços](https://dev.to/tuliocalil/criando-health-check-para-microservicos-dj9) - Como criar e oque implementar nos seus microserviços.
 
 - [Criando serviço de envio de e-mail com Elixir](https://dev.to/tuliocalil/criando-servico-de-envio-de-e-mail-com-elixir-2l1g) - Que tal criar sua primeira aplicação com elixir?
